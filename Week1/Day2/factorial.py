@@ -11,5 +11,12 @@ number = int(input("Enter the number:"))
 if number<=0:
     print("Invalid Number")
 else:
-    result = factorial(number)
-    print("Factorial = ", result)
+    print("Factorial = ", factorial(number))
+
+# def Factorial(n):
+#     if n==1:
+#         return 1
+#     return n*Factorial(n-1)
+
+# number = int(input())
+# print(Factorial(number))

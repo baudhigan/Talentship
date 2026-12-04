@@ -31,3 +31,7 @@ def get_items(name: str, price: int):
         "item_name": name,
         "item_price": price
     }
+
+@app.get("/user/{user_id}")
+def get_user(user_id: int):
+    return {"id": user_id}

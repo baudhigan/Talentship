@@ -37,4 +37,5 @@ def get_student(student_id: int):
             status_code=404,
             detail="Student Not Found"
         )
-    return students[student_id]
+    else:
+        return students[student_id]

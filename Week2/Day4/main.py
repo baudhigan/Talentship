@@ -1,5 +1,6 @@
 from fastapi import FastAPI, status, Response, HTTPException
 from pydantic import BaseModel
+from sqlalchemy import create_engine    
 
 app = FastAPI()
 
@@ -52,7 +53,7 @@ def update_todo(todo_id: int, todo: TodoCreate):
         "todo_id": todo_id,
         **todo.model_dump()
     }
-    todos[todo_id] = update_todo
+    todos[todo_id] = updated_todo
     return updated_todo
 
 

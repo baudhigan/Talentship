@@ -16,15 +16,18 @@ INSERT INTO Students VALUES
 
 -- Filter by Grade
 
-SELECT * FROM Students
+SELECT * 
+FROM Students
 WHERE grade = 'A' OR grade = 'B';
 
 -- Sort by Name
 
-SELECT * FROM Students
+SELECT * 
+FROM Students
 ORDER BY names ASC;
 
 -- Find Students in a Range
 
-SELECT * FROM Students
+SELECT * 
+FROM Students
 WHERE marks BETWEEN 80 AND 90;

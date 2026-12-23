@@ -18,7 +18,7 @@ async def global_exception_handler(request: Request, exc: Exception):
     return JSONResponse(
         status_code= 500,
         content={"message": "Internal Server Error"}
-    )
+    )   
 
 #Creating Engine
 DATABASE_URL = "sqlite:///./todos.db"

@@ -2,12 +2,21 @@ from fastapi import FastAPI, Depends, HTTPException
 from pydantic import BaseModel
 from sqlalchemy import create_engine, Column, Integer, String, Boolean
 from sqlalchemy.orm import sessionmaker, declarative_base, Session 
+import os
+from dotenv import load_dotenv
 
 app = FastAPI()
 
-#Creating Engine
 DATABASE_URL = "sqlite:///./todos.db"
 
+# Creating Environment
+load_dotenv()
+
+DATABASE_URL = os.getenv("DATABASE_URL")
+APP_NAME = os.getenv("APP_NAME")
+DEBUG = os.getenv("DEBUG")
+
+# Creating Engine
 engine = create_engine(
     DATABASE_URL,
     connect_args={"check_same_thread": False}

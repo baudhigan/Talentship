@@ -1,0 +1,69 @@
+1. Primary Key:
+    Unique identifier that identifies each record in a table.
+
+2. Foreign Key:
+    Connects one table to another. It is a primary key or another unique key in a referenced table. 
+
+3. Unique Key:
+    Does not allow any duplicate values in a column.
+    CREATE TABLE users (
+        id INT PRIMARY KEY,
+        username VARCHAR(50) UNIQUE,
+        password VARCHAR(50)
+    );  
+
+4. CHECK Constraint:
+    Ensures that the inserted data satisfies the specified condition.
+    CREATE TABLE students (     
+        id INT PRIMARY KEY,
+        name VARCHAR(50) UNIQUE,
+        age INT CHECK (age<=18)
+    );
+
+5. Get first 100 records:
+    SELECT * FROM students
+    LIMIT 100
+
+6. LIMIT AND OFFSET:
+    LIMIT : Gets how many to be wanted.
+    SELECT * FROM students
+    LIMIT 50
+
+    OFFSET : Tells how many records to skip before retrieving.
+    SELECT * FROM students
+    LIMIT 10 OFFSET 20
+
+7. GenAI:
+    Generative AI learns patterns from the existing data and uses them to generate contents like Text, Audio, Images, Codes, etc.
+
+8. Prompt:
+    An instruction or input given to an AI to generate contents.
+
+    System Prompt:
+        Defines AI's behavior, rules and roles.
+    
+    User Prompt:
+        The actual input or instruction given by the user.
+    
+9. Types of Prompt:
+    - Zero-shot
+    - One-shot
+    - Few-shot
+    - Instruction-based 
+    - Context-based
+    - Role-based
+    - Chain-of-thought style
+
+10. AI Providers:       LLM:
+    - OpenAI            - ChatGPT
+    - Google            - Gemini
+    - Claude            - Claude
+    - Meta              - Llama
+
+11. LLM:
+     Large Language Model which uses trained information to process information and generates an output.
+
+12. Open-Source LLM:
+     Source codes, model weights and other components can be used by everyone under a license.
+
+13. 
